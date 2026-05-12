@@ -1,0 +1,5 @@
+[
+  { "id": "i1", "description": "Behind-the-scenes team introduction video", "idealDeliveryDate": "2026-06-01", "createdAt": "2026-01-01T00:00:00Z" },
+  { "id": "i2", "description": "Customer testimonials compilation", "idealDeliveryDate": null, "createdAt": "2026-01-01T00:00:00Z" },
+  { "id": "i3", "description": "Quick tip series: Top 5 Cynch features", "idealDeliveryDate": "2026-07-01", "createdAt": "2026-01-01T00:00:00Z" }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Login form password field doesn't clear on failed auth",
+    "description": "When authentication fails, the password input retains its value instead of clearing, exposing the typed password on the next interaction.",
+    "severity": "high",
+    "status": "open",
+    "project": "Studio PM",
+    "assignedTo": [1],
+    "color": "#e05252",
+    "reporter": "Nieves Rojo",
+    "createdAt": "2026-05-01"
+  },
+  {
+    "id": 2,
+    "title": "Task deadline map overflows on small viewports",
+    "description": "The 30-day milestone timeline on the dashboard clips its rightmost labels on screens narrower than 1280px.",
+    "severity": "medium",
+    "status": "in_progress",
+    "project": "Studio PM",
+    "assignedTo": [1, 2],
+    "color": "#4a9ede",
+    "reporter": "Nieves Rojo",
+    "createdAt": "2026-05-03"
+  },
+  {
+    "id": 3,
+    "title": "New expo booth X banner — asset upload fails silently",
+    "description": "Uploading files larger than 4 MB on the Asset Library page returns no error message and leaves the upload button in a loading state indefinitely.",
+    "severity": "critical",
+    "status": "open",
+    "project": "New expo booth X",
+    "assignedTo": [2],
+    "color": "#9b7fe8",
+    "reporter": "Nieves Rojo",
+    "createdAt": "2026-05-05"
+  }
+]

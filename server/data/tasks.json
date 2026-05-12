@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Creating a new radar page",
+    "project": "Studio PM",
+    "assignedTo": [
+      1
+    ],
+    "priority": "Low",
+    "status": "Doing",
+    "dueDate": "2026-05-20",
+    "createdAt": "2026-05-01",
+    "tags": [
+      "Design",
+      "Web"
+    ],
+    "estimatedHours": 4,
+    "description": ""
+  },
+  {
+    "id": 2,
+    "title": "New expo booth X banner",
+    "project": "Events",
+    "assignedTo": [
+      1
+    ],
+    "priority": "Medium",
+    "status": "To do",
+    "dueDate": "2026-05-13",
+    "createdAt": "2026-05-03",
+    "tags": [
+      "Design",
+      "Print"
+    ],
+    "estimatedHours": 3,
+    "description": "Create a banner like this link&nbsp;https://www.vistaprint.com/signs-posters/x-banners for Cynch"
+  },
+  {
+    "id": 3,
+    "createdAt": "2026-05-08",
+    "description": "",
+    "title": "Create design for BCs",
+    "project": "Create business cards for https://mydocis.me/",
+    "assignedTo": [
+      1
+    ],
+    "priority": "Medium",
+    "dueDate": null,
+    "estimatedHours": null,
+    "tags": [],
+    "status": "To do"
+  },
+  {
+    "id": 4,
+    "createdAt": "2026-05-08",
+    "description": "",
+    "title": "Design the pomodoro section",
+    "project": "Pomodoro tracker for Cynch",
+    "assignedTo": [],
+    "priority": "Low",
+    "dueDate": null,
+    "estimatedHours": null,
+    "tags": [],
+    "status": "To do"
+  }
+]

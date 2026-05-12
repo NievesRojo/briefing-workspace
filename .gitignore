@@ -1,0 +1,28 @@
+# Claude Code internal
+.claude/
+
+# Dependencies
+node_modules/
+pm-manager/node_modules/
+server/node_modules/
+
+# Build output
+pm-manager/dist/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Uploads (user files — keep folder, ignore contents)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

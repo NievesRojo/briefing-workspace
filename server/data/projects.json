@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Studio PM",
+    "description": "Internal project management tool for the design and marketing department.",
+    "client": "Cynch",
+    "billing": "none",
+    "color": "#15a089"
+  },
+  {
+    "id": 2,
+    "name": "Events",
+    "description": "Expo booth design and print materials for upcoming trade shows.",
+    "client": "Cynch",
+    "billing": "billable",
+    "color": "#f0b429"
+  },
+  {
+    "id": 3,
+    "billing": "none",
+    "color": "#e55353",
+    "name": "Pomodoro tracker for Cynch",
+    "description": "Add a pomodoro tracker in this same page",
+    "client": ""
+  }
+]

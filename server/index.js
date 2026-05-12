@@ -1,6 +1,7 @@
 const express = require("express");
 const cors    = require("cors");
 const bcrypt  = require("bcryptjs");
+const path    = require("path");
 const { read, write } = require("./db");
 
 const app = express();
@@ -44,7 +45,14 @@ app.get("/api/events", (req, res) => {
   addClient(res);
   req.on("close", () => removeClient(res));
 });
-app.use("/uploads",      require("express").static(require("path").join(__dirname, "uploads")));
+app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
-const PORT = 3001;
+// ── Serve React frontend in production ───────────────────
+const distPath = path.join(__dirname, "../pm-manager/dist");
+app.use(express.static(distPath));
+app.get("*", (req, res) => {
+  res.sendFile(path.join(distPath, "index.html"));
+});
+
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => console.log(`API  →  http://localhost:${PORT}`));

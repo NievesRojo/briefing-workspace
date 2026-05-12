@@ -1,0 +1,12 @@
+{
+  "name": "briefing-workspace",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd pm-manager && npm install && npm run build",
+    "start": "node server/index.js",
+    "install-server": "cd server && npm install"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

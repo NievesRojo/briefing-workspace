@@ -50,7 +50,7 @@ app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 // ── Serve React frontend in production ───────────────────
 const distPath = path.join(__dirname, "../pm-manager/dist");
 app.use(express.static(distPath));
-app.get("*", (req, res) => {
+app.get(/(.*)/, (req, res) => {
   res.sendFile(path.join(distPath, "index.html"));
 });
 

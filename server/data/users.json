@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@example.com",
+    "role": "Admin",
+    "color": "#8a8af0",
+    "title": "",
+    "department": "",
+    "capacity": 40,
+    "_initPassword": "changeme"
+  }
+]

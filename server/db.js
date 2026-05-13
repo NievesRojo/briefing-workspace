@@ -4,7 +4,9 @@ const path = require("path");
 const dir = path.join(__dirname, "data");
 
 function read(file) {
-  return JSON.parse(fs.readFileSync(path.join(dir, file), "utf8"));
+  const filePath = path.join(dir, file);
+  if (!fs.existsSync(filePath)) return [];
+  return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }
 
 function write(file, data) {
